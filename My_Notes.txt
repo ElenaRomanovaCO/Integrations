@@ -1,0 +1,19 @@
+# 1. Create virtual environment
+python -m venv .venv
+
+# Activate virtual environment first
+.venv\Scripts\activate
+
+# Install all dependencies
+pip install -r requirements.txt
+
+## 4. OR install from pyproject.toml
+## pip install -e 
+
+
+ bash setup_integration_short.sh
+
+
+
+git remote set-url origin https://github.com/ElenaRomanovaCO/Integrations.git
+git push -u origin master
